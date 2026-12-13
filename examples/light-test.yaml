@@ -1,0 +1,7 @@
+action: remote.send_command
+target:
+  entity_id: remote.remote_control
+data:
+  command:
+    - "rf:eyJudW0iOjEsInZlciI6IjIiLCJzdHVkeV9mZXEiOiI0MzMuOTIiLCJkYXRhMCI6ImZCVjFBMGNFZFFOSEJIVURSd1IxQTBjRWRRTkhCSFVEUndSMUEwY0VkUU5IQkhnRldBSjRCVmdDZUFWWUFwQUJRQWFRQVVBR2tBRkFCcEFCUUFhUUFVQUdrQUZBQnBBQlFBYVFBVUFHa0FGQUJwQUJRQVo0QlZnQ2tBRkFCcEFCIiwibHYiOlsxXX0="
+  num_repeats: 1

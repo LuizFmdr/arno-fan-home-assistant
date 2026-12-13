@@ -1,0 +1,335 @@
+type: vertical-stack
+cards:
+  - type: heading
+    heading: "Ventilador Exemplo"
+    heading_style: title
+    icon: mdi:ceiling-fan
+  - type: grid
+    columns: 3
+    square: false
+    cards:
+      - type: button
+        name: "Liga / desliga"
+        icon: mdi:power
+        icon_height: 28px
+        show_state: false
+        hold_action:
+          action: none
+        tap_action:
+          action: perform-action
+          perform_action: remote.send_command
+          target:
+            entity_id: remote.remote_control
+          data:
+            command:
+              - "rf:eyJudW0iOjEsInZlciI6IjIiLCJzdHVkeV9mZXEiOiI0MzMuOTIiLCJkYXRhMCI6ImZCVjFBMGNFZFFOSEJIVURSd1IxQTBjRWRRTkhCSFVEUndSMUEwY0VkUU5IQkhnRldBSjRCVmdDZUFWWUFwQUJRQWFRQVVBR2tBRkFCcEFCUUFhUUFVQUdrQUZBQnBBQlFBYVFBVUFHa0FGQUJuZ0ZXQUo0QlZnQ2tBRkFCcEFCIiwibHYiOlsxXX0="
+            num_repeats: 1
+      - type: button
+        name: "Luz"
+        icon: mdi:lightbulb-outline
+        icon_height: 28px
+        show_state: false
+        hold_action:
+          action: none
+        tap_action:
+          action: perform-action
+          perform_action: remote.send_command
+          target:
+            entity_id: remote.remote_control
+          data:
+            command:
+              - "rf:eyJudW0iOjEsInZlciI6IjIiLCJzdHVkeV9mZXEiOiI0MzMuOTIiLCJkYXRhMCI6ImZCVjFBMGNFZFFOSEJIVURSd1IxQTBjRWRRTkhCSFVEUndSMUEwY0VkUU5IQkhnRldBSjRCVmdDZUFWWUFwQUJRQWFRQVVBR2tBRkFCcEFCUUFhUUFVQUdrQUZBQnBBQlFBYVFBVUFHa0FGQUJwQUJRQVo0QlZnQ2tBRkFCcEFCIiwibHYiOlsxXX0="
+            num_repeats: 1
+      - type: button
+        name: "Parar vento"
+        icon: mdi:fan-off
+        icon_height: 28px
+        show_state: false
+        hold_action:
+          action: none
+        tap_action:
+          action: perform-action
+          perform_action: remote.send_command
+          target:
+            entity_id: remote.remote_control
+          data:
+            command:
+              - "rf:eyJudW0iOjEsInZlciI6IjIiLCJzdHVkeV9mZXEiOiI0MzMuOTIiLCJkYXRhMCI6ImZCVjFBMGNFZFFOSEJIVURSd1IxQTBjRWRRTkhCSFVEUndSMUEwY0VkUU5IQkhnRldBSjRCVmdDZUFWWUFwQUJRQWFRQVVBR2tBRkFCcEFCUUFhUUFVQUdlQVZZQXBBQlFBWjRCVmdDa0FGQUJuZ0ZXQUo0QlZnQ2tBRkFCcEFCIiwibHYiOlsxXX0="
+            num_repeats: 1
+  - type: heading
+    heading: Velocidade
+    heading_style: subtitle
+  - type: grid
+    columns: 3
+    square: false
+    cards:
+      - type: button
+        name: "Vel. 1"
+        icon: mdi:numeric-1-circle-outline
+        icon_height: 28px
+        show_state: false
+        hold_action:
+          action: none
+        tap_action:
+          action: perform-action
+          perform_action: remote.send_command
+          target:
+            entity_id: remote.remote_control
+          data:
+            command:
+              - "rf:eyJudW0iOjEsInZlciI6IjIiLCJzdHVkeV9mZXEiOiI0MzMuOTIiLCJkYXRhMCI6ImZCVjFBMGNFZFFOSEJIVURSd1IxQTBjRWRRTkhCSFVEUndSMUEwY0VkUU5IQkhnRldBSjRCVmdDZUFWWUFwQUJRQWFRQVVBR2tBRkFCcEFCUUFhUUFVQUdrQUZBQnBBQlFBYVFBVUFHa0FGQUJwQUJRQWFRQVVBR2VBVllBcEFCIiwibHYiOlsxXX0="
+            num_repeats: 1
+      - type: button
+        name: "Vel. 2"
+        icon: mdi:numeric-2-circle-outline
+        icon_height: 28px
+        show_state: false
+        hold_action:
+          action: none
+        tap_action:
+          action: perform-action
+          perform_action: remote.send_command
+          target:
+            entity_id: remote.remote_control
+          data:
+            command:
+              - "rf:eyJudW0iOjEsInZlciI6IjIiLCJzdHVkeV9mZXEiOiI0MzMuOTIiLCJkYXRhMCI6ImxCRjFBMGNFZFFOSEJIVURSd1IxQTBjRWRRTkhCSFVEUndSMUEwY0VkUU5IQkhnRldBSjRCVmdDZUFWWUFwQUJRQWFRQVVBR2tBRkFCcEFCUUFhUUFVQUdlQVZZQW5nRldBS1FBVUFHZUFWWUFwQUJRQWFRQVVBR2tBRkFCbmdGIiwibHYiOlsxXX0="
+            num_repeats: 1
+      - type: button
+        name: "Vel. 3"
+        icon: mdi:numeric-3-circle-outline
+        icon_height: 28px
+        show_state: false
+        hold_action:
+          action: none
+        tap_action:
+          action: perform-action
+          perform_action: remote.send_command
+          target:
+            entity_id: remote.remote_control
+          data:
+            command:
+              - "rf:eyJudW0iOjEsInZlciI6IjIiLCJzdHVkeV9mZXEiOiI0MzMuOTIiLCJkYXRhMCI6ImZCVjFBMGNFZFFOSEJIVURSd1IxQTBjRWRRTkhCSFVEUndSMUEwY0VkUU5IQkhnRldBSjRCVmdDZUFWWUFwQUJRQWFRQVVBR2tBRkFCcEFCUUFhUUFVQUdrQUZBQnBBQlFBYVFBVUFHa0FGQUJwQUJRQWFRQVVBR2tBRkFCcEFCIiwibHYiOlsxXX0="
+            num_repeats: 1
+      - type: button
+        name: "Vel. 4"
+        icon: mdi:numeric-4-circle-outline
+        icon_height: 28px
+        show_state: false
+        hold_action:
+          action: none
+        tap_action:
+          action: perform-action
+          perform_action: remote.send_command
+          target:
+            entity_id: remote.remote_control
+          data:
+            command:
+              - "rf:eyJudW0iOjEsInZlciI6IjIiLCJzdHVkeV9mZXEiOiI0MzMuOTIiLCJkYXRhMCI6ImZCVjFBMGNFZFFOSEJIVURSd1IxQTBjRWRRTkhCSFVEUndSMUEwY0VkUU5IQkhnRldBSjRCVmdDZUFWWUFwQUJRQWFRQVVBR2tBRkFCcEFCUUFhUUFVQUdrQUZBQnBBQlFBYVFBVUFHa0FGQUJuZ0ZXQUo0QlZnQ2VBVllBcEFCIiwibHYiOlsxXX0="
+            num_repeats: 1
+      - type: button
+        name: "Vel. 5"
+        icon: mdi:numeric-5-circle-outline
+        icon_height: 28px
+        show_state: false
+        hold_action:
+          action: none
+        tap_action:
+          action: perform-action
+          perform_action: remote.send_command
+          target:
+            entity_id: remote.remote_control
+          data:
+            command:
+              - "rf:eyJudW0iOjEsInZlciI6IjIiLCJzdHVkeV9mZXEiOiI0MzMuOTIiLCJkYXRhMCI6ImZCVjFBMGNFZFFOSEJIVURSd1IxQTBjRWRRTkhCSFVEUndSMUEwY0VkUU5IQkhnRldBSjRCVmdDZUFWWUFwQUJRQWFRQVVBR2tBRkFCcEFCUUFhUUFVQUdrQUZBQnBBQlFBYVFBVUFHa0FGQUJwQUJRQVo0QlZnQ2VBVllBcEFCIiwibHYiOlsxXX0="
+            num_repeats: 1
+      - type: button
+        name: "Vel. 6"
+        icon: mdi:numeric-6-circle-outline
+        icon_height: 28px
+        show_state: false
+        hold_action:
+          action: none
+        tap_action:
+          action: perform-action
+          perform_action: remote.send_command
+          target:
+            entity_id: remote.remote_control
+          data:
+            command:
+              - "rf:eyJudW0iOjEsInZlciI6IjIiLCJzdHVkeV9mZXEiOiI0MzMuOTIiLCJkYXRhMCI6ImxCRjFBMGNFZFFOSEJIVURSd1IxQTBjRWRRTkhCSFVEUndSMUEwY0VkUU5IQkhnRldBSjRCVmdDZUFWWUFwQUJRQWFRQVVBR2tBRkFCcEFCUUFhUUFVQUdlQVZZQW5nRldBSjRCVmdDa0FGQUJwQUJRQWFRQVVBR2tBRkFCbmdGIiwibHYiOlsxXX0="
+            num_repeats: 1
+  - type: heading
+    heading: Modos
+    heading_style: subtitle
+  - type: grid
+    columns: 2
+    square: false
+    cards:
+      - type: button
+        name: "Brisa"
+        icon: mdi:weather-windy
+        icon_height: 28px
+        show_state: false
+        hold_action:
+          action: none
+        tap_action:
+          action: perform-action
+          perform_action: remote.send_command
+          target:
+            entity_id: remote.remote_control
+          data:
+            command:
+              - "rf:eyJudW0iOjEsInZlciI6IjIiLCJzdHVkeV9mZXEiOiI0MzMuOTIiLCJkYXRhMCI6ImZCVjFBMGNFZFFOSEJIVURSd1IxQTBjRWRRTkhCSFVEUndSMUEwY0VkUU5IQkhnRldBSjRCVmdDZUFWWUFwQUJRQWFRQVVBR2tBRkFCcEFCUUFhUUFVQUdlQVZZQW5nRldBSjRCVmdDa0FGQUJwQUJRQWFRQVVBR2VBVllBcEFCIiwibHYiOlsxXX0="
+            num_repeats: 1
+      - type: button
+        name: "Reversão"
+        icon: mdi:swap-horizontal
+        icon_height: 28px
+        show_state: false
+        hold_action:
+          action: none
+        tap_action:
+          action: perform-action
+          perform_action: remote.send_command
+          target:
+            entity_id: remote.remote_control
+          data:
+            command:
+              - "rf:eyJudW0iOjEsInZlciI6IjIiLCJzdHVkeV9mZXEiOiI0MzMuOTIiLCJkYXRhMCI6ImZCVjFBMGNFZFFOSEJIVURSd1IxQTBjRWRRTkhCSFVEUndSMUEwY0VkUU5IQkhnRldBSjRCVmdDZUFWWUFwQUJRQWFRQVVBR2tBRkFCcEFCUUFhUUFVQUdlQVZZQXBBQlFBWjRCVmdDa0FGQUJwQUJRQWFRQVVBR2VBVllBcEFCIiwibHYiOlsxXX0="
+            num_repeats: 1
+      - type: button
+        name: "Verano"
+        icon: mdi:white-balance-sunny
+        icon_height: 28px
+        show_state: false
+        hold_action:
+          action: none
+        tap_action:
+          action: perform-action
+          perform_action: remote.send_command
+          target:
+            entity_id: remote.remote_control
+          data:
+            command:
+              - "rf:eyJudW0iOjEsInZlciI6IjIiLCJzdHVkeV9mZXEiOiI0MzMuOTIiLCJkYXRhMCI6ImxCRjFBMGNFZFFOSEJIVURSd1IxQTBjRWRRTkhCSFVEUndSMUEwY0VkUU5IQkhnRldBSjRCVmdDZUFWWUFwQUJRQWFRQVVBR2tBRkFCcEFCUUFhUUFVQUdlQVZZQXBBQlFBWjRCVmdDa0FGQUJuZ0ZXQUtRQVVBR2tBRkFCbmdGIiwibHYiOlsxXX0="
+            num_repeats: 1
+      - type: button
+        name: "Dormir (ZZZ)"
+        icon: mdi:power-sleep
+        icon_height: 28px
+        show_state: false
+        hold_action:
+          action: none
+        tap_action:
+          action: perform-action
+          perform_action: remote.send_command
+          target:
+            entity_id: remote.remote_control
+          data:
+            command:
+              - "rf:eyJudW0iOjEsInZlciI6IjIiLCJzdHVkeV9mZXEiOiI0MzMuOTIiLCJkYXRhMCI6ImZCVjFBMGNFZFFOSEJIVURSd1IxQTBjRWRRTkhCSFVEUndSMUEwY0VkUU5IQkhnRldBSjRCVmdDZUFWWUFwQUJRQWFRQVVBR2tBRkFCcEFCUUFhUUFVQUdlQVZZQXBBQlFBWjRCVmdDa0FGQUJwQUJRQWFRQVVBR2tBRkFCcEFCIiwibHYiOlsxXX0="
+            num_repeats: 1
+  - type: heading
+    heading: Temporizador
+    heading_style: subtitle
+  - type: grid
+    columns: 3
+    square: false
+    cards:
+      - type: button
+        name: "1 h"
+        icon: mdi:timer-outline
+        icon_height: 28px
+        show_state: false
+        hold_action:
+          action: none
+        tap_action:
+          action: perform-action
+          perform_action: remote.send_command
+          target:
+            entity_id: remote.remote_control
+          data:
+            command:
+              - "rf:eyJudW0iOjEsInZlciI6IjIiLCJzdHVkeV9mZXEiOiI0MzMuOTIiLCJkYXRhMCI6ImxCRjFBMGNFZFFOSEJIVURSd1IxQTBjRWRRTkhCSFVEUndSMUEwY0VkUU5IQkhnRldBSjRCVmdDZUFWWUFwQUJRQWFRQVVBR2tBRkFCcEFCUUFhUUFVQUdlQVZZQXBBQlFBWjRCVmdDa0FGQUJwQUJRQVo0QlZnQ2tBRkFCbmdGIiwibHYiOlsxXX0="
+            num_repeats: 1
+      - type: button
+        name: "2 h"
+        icon: mdi:timer-outline
+        icon_height: 28px
+        show_state: false
+        hold_action:
+          action: none
+        tap_action:
+          action: perform-action
+          perform_action: remote.send_command
+          target:
+            entity_id: remote.remote_control
+          data:
+            command:
+              - "rf:eyJudW0iOjEsInZlciI6IjIiLCJzdHVkeV9mZXEiOiI0MzMuOTIiLCJkYXRhMCI6ImxCRjFBMGNFZFFOSEJIVURSd1IxQTBjRWRRTkhCSFVEUndSMUEwY0VkUU5IQkhnRldBSjRCVmdDZUFWWUFwQUJRQWFRQVVBR2tBRkFCcEFCUUFhUUFVQUdrQUZBQnBBQlFBYVFBVUFHZUFWWUFwQUJRQWFRQVVBR2tBRkFCbmdGIiwibHYiOlsxXX0="
+            num_repeats: 1
+      - type: button
+        name: "4 h"
+        icon: mdi:timer-outline
+        icon_height: 28px
+        show_state: false
+        hold_action:
+          action: none
+        tap_action:
+          action: perform-action
+          perform_action: remote.send_command
+          target:
+            entity_id: remote.remote_control
+          data:
+            command:
+              - "rf:eyJudW0iOjEsInZlciI6IjIiLCJzdHVkeV9mZXEiOiI0MzMuOTIiLCJkYXRhMCI6ImZCVjFBMGNFZFFOSEJIVURSd1IxQTBjRWRRTkhCSFVEUndSMUEwY0VkUU5IQkhnRldBSjRCVmdDZUFWWUFwQUJRQWFRQVVBR2tBRkFCcEFCUUFhUUFVQUdrQUZBQnBBQlFBWjRCVmdDa0FGQUJwQUJRQWFRQVVBR2VBVllBcEFCIiwibHYiOlsxXX0="
+            num_repeats: 1
+      - type: button
+        name: "6 h"
+        icon: mdi:timer-outline
+        icon_height: 28px
+        show_state: false
+        hold_action:
+          action: none
+        tap_action:
+          action: perform-action
+          perform_action: remote.send_command
+          target:
+            entity_id: remote.remote_control
+          data:
+            command:
+              - "rf:eyJudW0iOjEsInZlciI6IjIiLCJzdHVkeV9mZXEiOiI0MzMuOTIiLCJkYXRhMCI6ImZCVjFBMGNFZFFOSEJIVURSd1IxQTBjRWRRTkhCSFVEUndSMUEwY0VkUU5IQkhnRldBSjRCVmdDZUFWWUFwQUJRQWFRQVVBR2tBRkFCcEFCUUFhUUFVQUdrQUZBQm5nRldBS1FBVUFHa0FGQUJwQUJRQVo0QlZnQ2tBRkFCcEFCIiwibHYiOlsxXX0="
+            num_repeats: 1
+      - type: button
+        name: "8 h"
+        icon: mdi:timer-outline
+        icon_height: 28px
+        show_state: false
+        hold_action:
+          action: none
+        tap_action:
+          action: perform-action
+          perform_action: remote.send_command
+          target:
+            entity_id: remote.remote_control
+          data:
+            command:
+              - "rf:eyJudW0iOjEsInZlciI6IjIiLCJzdHVkeV9mZXEiOiI0MzMuOTIiLCJkYXRhMCI6ImZCVjFBMGNFZFFOSEJIVURSd1IxQTBjRWRRTkhCSFVEUndSMUEwY0VkUU5IQkhnRldBSjRCVmdDZUFWWUFwQUJRQWFRQVVBR2tBRkFCcEFCUUFhUUFVQUdrQUZBQm5nRldBSjRCVmdDa0FGQUJwQUJRQVo0QlZnQ2tBRkFCcEFCIiwibHYiOlsxXX0="
+            num_repeats: 1
+      - type: button
+        name: "Cancelar"
+        icon: mdi:timer-off-outline
+        icon_height: 28px
+        show_state: false
+        hold_action:
+          action: none
+        tap_action:
+          action: perform-action
+          perform_action: remote.send_command
+          target:
+            entity_id: remote.remote_control
+          data:
+            command:
+              - "rf:eyJudW0iOjEsInZlciI6IjIiLCJzdHVkeV9mZXEiOiI0MzMuOTIiLCJkYXRhMCI6ImZCVjFBMGNFZFFOSEJIVURSd1IxQTBjRWRRTkhCSFVEUndSMUEwY0VkUU5IQkhnRldBSjRCVmdDZUFWWUFwQUJRQWFRQVVBR2tBRkFCcEFCUUFhUUFVQUdlQVZZQXBBQlFBYVFBVUFHa0FGQUJuZ0ZXQUtRQVVBR2tBRkFCcEFCIiwibHYiOlsxXX0="
+            num_repeats: 1
